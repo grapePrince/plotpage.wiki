@@ -2,7 +2,7 @@
 
 1.1 메인화면
 
-  4&nbsp;
+  4<br>
 3126&nbsp;
   5&nbsp;
 &nbsp;
